@@ -1,0 +1,16 @@
+[project]
+name = "chess-engine"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["flask", "chess", "torch"]
+
+[tool.vercel]
+entrypoint = "chessEngine:app"
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
